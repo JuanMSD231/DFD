@@ -1,0 +1,25 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+68
+'Ingrese las Partes que se ha consumido del pastel (SOLO NUMERADOR)'
+5
+1
+1
+b
+6
+1
+9
+consumido
+5
+(8-b)
+4
+1
+54
+'Del pastel quedan restantes ', consumido, '/8 partes'
+1

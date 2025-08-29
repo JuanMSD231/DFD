@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+32
+'Ingrese el precio del articulo'
+5
+1
+7
+precioA
+4
+1
+34
+'Ingrese el porcentaje de Aumento'
+5
+1
+7
+aumento
+6
+1
+5
+final
+23
+precioA*(1+aumento/100)
+4
+1
+78
+'El precio final con el aumento del ' ,aumento, ' porciento es ', final, 'USD'
+1
